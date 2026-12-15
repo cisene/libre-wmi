@@ -372932,6 +372932,48 @@ manufacturers:
   vehicleTypes: null
   comment: null
   web: null
+- manufacturer: "1G9000"
+  manufacturerId: 11829
+  prefix: "1G9"
+  extension: "000"
+  name: "GREEN ELEC-MOTOR INC."
+  country: "United States"
+  region: "North America"
+  vehicleTypes:
+  - "Motorcycle"
+  comment: null
+  web: null
+  source: "NHTSA vPIC"
+  createdOn: "2015-07-08 09:48:18.437"
+
+- manufacturer: "3P9000"
+  manufacturerId: 11213
+  prefix: "3P9"
+  extension: "000"
+  name: "OPERBUS S.A. DE C.V."
+  country: "United States"
+  region: "North America"
+  vehicleTypes:
+  - "Trailer"
+  comment: null
+  web: null
+  source: "NHTSA vPIC"
+  createdOn: "2015-07-28 11:51:18.700"
+
+- manufacturer: "1F9000"
+  manufacturerId: 9940
+  prefix: "1F9"
+  extension: "000"
+  name: "HEAT INNOVATIONS INC."
+  country: "United States"
+  region: "North America"
+  vehicleTypes:
+  - "Trailer"
+  comment: null
+  web: null
+  source: "NHTSA vPIC"
+  createdOn: "2015-09-14 20:16:04.053"
+
 - manufacturer: "1L9550"
   manufacturerId: 13864
   prefix: "1L9"
