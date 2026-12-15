@@ -1,0 +1,1905 @@
+---
+scope: 157 candidates listed by exactly one of Wikibooks or Wikipedia
+source_snapshot: way-platform/vin-go@9620f2fe5982730683cc61a4eb882f84099488ba
+screening_method: Exact three-character check against pinned NHTSA vPIC WMI values and exact checks against the KBA WMI1 and WMI2 fields. A WMI2-only occurrence is not treated as an independent standalone WMI confirmation. The tables do not establish allocation dates.
+vpic_exact_matches: 0
+status_counts:
+  not_found_in_structured_sources: 100
+  kba_wmi2_only: 55
+  exact_kba_wmi1: 2
+candidates:
+- wmi_prefix: '612'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Tiger Racing (kit car)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '621'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - AC Cars (Ace)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '626'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Canoo Inc.
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '674'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Hines Specialty Vehicle Group
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 6KT
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - BCI Bus
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 6ZZ
+  region_group: Oceania (6-7)
+  candidate_source: Wikipedia
+  candidate_names:
+  - Low Volume (Grey) Import Vehicles which don't have 17 Digit VIN. Uses NON ISO VIN with "Filler 0's between WMI & Non Iso VIN – I.e Japanese VIN PV35-400637 would become 6ZZ0000PV35400637
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '717'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Thunder Mountain Custom Cycles
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '772'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Cozad (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '791'
+  region_group: Oceania (6-7)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dennis Eagle, Inc.
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '825'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - TICO Manufacturing Company (truck)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '848'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - G. Magyar (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '880'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Bolloré Bluebus
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 8F9
+  region_group: South America (8-9)
+  candidate_source: Wikipedia
+  candidate_names:
+  - Reborn Electric Motors SPA
+  source_urls:
+  - https://en.wikipedia.org/w/index.php?title=Reborn_Electric_Motors_SPA&action=edit&redlink=1
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '901'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Suckerpunch Sallys, LLC
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '903'
+  region_group: South America (8-9)
+  candidate_source: Wikipedia
+  candidate_names:
+  - Royal Enfield assembled by Grupo Multi
+  source_urls:
+  - https://en.wikipedia.org/wiki/Royal_Enfield
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '917'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Nogebus (Spain)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 92H
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Origem Brazil
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 92Z
+  region_group: South America (8-9)
+  candidate_source: Wikipedia
+  candidate_names:
+  - Great Wall Motors
+  source_urls:
+  - https://en.wikipedia.org/wiki/Great_Wall_Motors
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '970'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Three Two Chopper
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: '971'
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Cool Amphibious Manufacturers International
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '2401'
+      wmi1: VF9
+      wmi2: '971'
+      manufacturer: Novag SAS
+      location: Fressines/Frankreich
+- wmi_prefix: 98P
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - DAF Trucks
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 99H
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Shineray
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: 9VC
+  region_group: South America (8-9)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Fiat made by Nordex S.A. (Scudo, 2025 Titano)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: A11
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Morgan Roadster (V6) (USA)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7919'
+      wmi1: W09
+      wmi2: A11
+      manufacturer: A+M TRIKE'S MARKUS ROTHMUND
+      location: HERBERTINGEN
+- wmi_prefix: A17
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Carrozzeria Luigi Dalla Via (bus)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7930'
+      wmi1: W09
+      wmi2: A17
+      manufacturer: AUTO AUBURGER (ANHAENGER)
+      location: WALD,MAIERTSHOF
+    - kba_id: '8572'
+      wmi1: W09
+      wmi2: A17
+      manufacturer: AUTO AUBURGER (ANHAENGER)
+      location: WALD,MAIERTSHOF
+- wmi_prefix: A18
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - De Simon (bus)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7998'
+      wmi1: W09
+      wmi2: A18
+      manufacturer: AUTEK SPEZIALFAHRZEUGBAU-GMBH (ANHAENGER)
+      location: NEUSTRELITZ
+- wmi_prefix: A23
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - OdAZ (truck trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0587'
+      wmi1: W09
+      wmi2: A23
+      manufacturer: AVS NIEDERTREBRA GMBH (ANHAENGER)
+      location: NIEDERTREBRA
+- wmi_prefix: A27
+  region_group: Africa (A-H)
+  candidate_source: Wikipedia
+  candidate_names:
+  - Groenewold Carrosseriefabriek B.V.
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8408'
+      wmi1: W09
+      wmi2: A27
+      manufacturer: AVS AGGREGATEBAU GMBH (ANHAENGER)
+      location: EHINGEN-STETTEN
+- wmi_prefix: A33
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Bucher Schörling Italia (sweeper)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1284'
+      wmi1: W09
+      wmi2: A33
+      manufacturer: BSA GmbH
+      location: Marktschorgast
+    - kba_id: '8522'
+      wmi1: W09
+      wmi2: A33
+      manufacturer: ALFA LAVAL AGRI BSA GMBH (ANHAENGER)
+      location: MARKTSCHORGAST
+    - kba_id: '8829'
+      wmi1: W09
+      wmi2: A33
+      manufacturer: DELAVAL BSA GMBH (ANHAENGER)
+      location: MARKTSCHORGAST
+- wmi_prefix: A55
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Artega Automobile
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1310'
+      wmi1: W09
+      wmi2: A55
+      manufacturer: Artega GmbH
+      location: Delbrück
+- wmi_prefix: A71
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Apollo
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1797'
+      wmi1: W09
+      wmi2: A71
+      manufacturer: Apollo Automobil GmbH
+      location: Denkendorf
+- wmi_prefix: A98
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - VARZ (trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AD4
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - ВМЗ (VMZ) bus
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AFD
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - BAIC Automotive South Africa
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AFZ
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Fiat Auto South Africa
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AH3
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Atmos Chrást s.r.o. (Czech Republic)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '2414'
+      wmi1: TK9
+      wmi2: AH3
+      manufacturer: ATMOS Chrast s.r.o.
+      location: Chrast/Tschechische Republik
+- wmi_prefix: AM0
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - AMO Plant (bus) (Latvia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AP3
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Agados, spol. s.r.o. (trailer) (Czech Republic)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8009'
+      wmi1: TK9
+      wmi2: AP3
+      manufacturer: AGADOS SPOLECNOST s.r.o. (TRAILER)
+      location: VELKE MEZIRICI/CZ
+- wmi_prefix: AR1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Emtech (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AS0
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - ASKO (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8033'
+      wmi1: U59
+      wmi2: AS0
+      manufacturer: ASKO A.S. (ANHAENGER)
+      location: KOSICE/SLOWAKEI
+- wmi_prefix: AT1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - ATP Trucks, ATP Bus
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: AYS
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Jiangsu Alfa Bus Co., Ltd. (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: B01
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Sfakianakis bus Greece
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6499'
+      wmi1: W09
+      wmi2: B01
+      manufacturer: ARTUR BLOETZ KG FAHRZEUGBAU (ANHAENGER)
+      location: BRAUNSCHWEIG-BIENRODE
+- wmi_prefix: B19
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Stryi Avto (bus) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6536'
+      wmi1: W09
+      wmi2: B19
+      manufacturer: BREINING Maschinen-und Fahrzeugbau GmbH
+      location: Remshalden-Grunbach
+- wmi_prefix: B21
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Everlast (truck trailer) (Ukraine)
+  - Hellenic Vehicle Industry - ELVO bus Greece
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7988'
+      wmi1: W09
+      wmi2: B21
+      manufacturer: L.BARTELS GMBH METALL-UND FAHRZEUGBAU (ANHAENGER)
+      location: SCHARREL
+- wmi_prefix: B24
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - NK Trailers (truck trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7944'
+      wmi1: W09
+      wmi2: B24
+      manufacturer: FAHRZEUGBAU BOECKMANN, DIETER INH.SIEGFRIED KAHRS,ANH
+      location: BREMERVOERDE-HESEDORF
+- wmi_prefix: B32
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Santey (trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0537'
+      wmi1: W09
+      wmi2: B32
+      manufacturer: FAHRZEUGBAU BUTZEN GMBH (ANHAENGER)
+      location: BUTZEN
+- wmi_prefix: B34
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Mistrall Siloveicoli (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6384'
+      wmi1: W09
+      wmi2: B34
+      manufacturer: BLOMENROEHR FAHRZEUGBAU GMBH (ANHAENGER)
+      location: GESEKE
+- wmi_prefix: B45
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Bolgan (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0526'
+      wmi1: W09
+      wmi2: B45
+      manufacturer: HELMUT BOSSERT FAHRZEUGBAU (ANHAENGER)
+      location: DORNHAN
+- wmi_prefix: B48
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Bultmann (trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8406'
+      wmi1: W09
+      wmi2: B48
+      manufacturer: FAB, FRANZ BUELTMANN (ANHAENGER)
+      location: ANROECHTE
+- wmi_prefix: B49
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - OMSP Macola (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8425'
+      wmi1: W09
+      wmi2: B49
+      manufacturer: AUGUST BRUNS LANDMASCHINEN GMBH (ANHAENGER)
+      location: CLOPPENBURG
+- wmi_prefix: B65
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Avtoban (trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8530'
+      wmi1: W09
+      wmi2: B65
+      manufacturer: H.BIEGER INH.HEINRICH KAPPEN (ANHAENGER)
+      location: RHEINE
+- wmi_prefix: B75
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Knott (trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8643'
+      wmi1: W09
+      wmi2: B75
+      manufacturer: BLUMENBECKER-TECHNIK GMBH (ANHAENGER)
+      location: SCHAFSTAEDT
+- wmi_prefix: B91
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Boerner (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1255'
+      wmi1: W09
+      wmi2: B91
+      manufacturer: FVG GmbH & Co. KG
+      location: Wildeshausen
+    - kba_id: '9868'
+      wmi1: W09
+      wmi2: B91
+      manufacturer: BOERNER NUTZFZG. GMBH (NUTZFAHRZEUGE)
+      location: WILDESHAUSEN
+- wmi_prefix: B95
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Carrozzeria Autodromo Modena (bus)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '9964'
+      wmi1: W09
+      wmi2: B95
+      manufacturer: BEYER GMBH (ANHAENGER)
+      location: VIERNHEIM
+- wmi_prefix: B98
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - VESTT (truck trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1392'
+      wmi1: W09
+      wmi2: B98
+      manufacturer: Borossi Motors Limited
+      location: Buchholz
+- wmi_prefix: BAB
+  region_group: Africa (A-H)
+  candidate_source: Wikipedia
+  candidate_names:
+  - BMW cars 1986-2019
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BC2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - BC-LDS (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BF8
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Rosvan bus
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BFC
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Beijing North Huade Neoplan Bus Co., Ltd.
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BG1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - GALA Syriusz (trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BG7
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - FAP (Serbia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BH8
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Megabus (bus) (Serbia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BM1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Beamish Beach Buggies (South Africa)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BM2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Feniksbus (minibus) (Serbia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BR1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Mercedes-Benz Algeria (SAFAV MB)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '9619'
+      wmi1: UH9
+      wmi2: BR1
+      manufacturer: BREDAL A/S
+      location: VEJLE/DAENEMARK
+- wmi_prefix: BRY
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - FIAT Algeria
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BU1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - BODEX (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: BUK
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Kiira Motors Corporation, Uganda
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: C09
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Carnehl Fahrzeugbau (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6454'
+      wmi1: W09
+      wmi2: C09
+      manufacturer: HEINRICH CARNEHL FAHRZEUGBAU (ANHAENGER)
+      location: PATTENSEN/HARZ
+- wmi_prefix: C38
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dulevo (sweeper)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: C49
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - TAD (truck trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: C65
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Electron (Ukraine)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: C79
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Electron (bus) (Ukraine)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CA2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Oasa bus (Oprava a stavba automobilů) (Czech Republic)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CA3
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - MCV bus (Egypt)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CAG
+  region_group: Africa (A-H)
+  candidate_source: Wikipedia
+  candidate_names:
+  - MAC for Mobility Manufacturing (Mansour Automotive Group)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CAH
+  region_group: Africa (A-H)
+  candidate_source: Wikipedia
+  candidate_names:
+  - MAC for Mobility Manufacturing (Mansour Automotive Group)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CB3
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Eurobus (Croatia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CN1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - TR-Tec Pty Ltd. (South Africa)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: CU2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - EvoBus Russland (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: D04
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - DOLL (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0623'
+      wmi1: W09
+      wmi2: D04
+      manufacturer: EMIL DOLL GMBH + CO KG FZ-U.KAROSSERIEBAU(ANHAENGER)
+      location: OPPENAU/BADEN
+    - kba_id: '7869'
+      wmi1: W09
+      wmi2: D04
+      manufacturer: DOLL FAHRZEUGBAU GMBH (ANHAENGER)
+      location: OPPENAU/BADEN
+- wmi_prefix: D17
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dinkel (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0424'
+      wmi1: W09
+      wmi2: D17
+      manufacturer: KURT DINKEL KAROSSERIE-FAHRZEUGBAU GMBH (ANHAENGER)
+      location: WERTHEIM/MAIN
+- wmi_prefix: D44
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Militsis (trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1677'
+      wmi1: W09
+      wmi2: D44
+      manufacturer: Dachs GmbH
+      location: Schöneck
+- wmi_prefix: D50
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Italdesign Giugiaro
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: D75
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Barrel Dash (truck trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DA3
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - DAB - Danish Automobile Building (acquired by Scania) (Denmark)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DDY
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Geyushi Motors (bus) (Egypt)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DE2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Demarco (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DJ2
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - VMK (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DR1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dromech (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: DUR
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - TAM bus (Slovenia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: E04
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Eder (trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1575'
+      wmi1: W09
+      wmi2: E04
+      manufacturer: Eder GmbH
+      location: Tuntenhausen
+- wmi_prefix: E15
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Tecnobus Industries S.r.l.
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7946'
+      wmi1: W09
+      wmi2: E15
+      manufacturer: EPRA BOOTSTRAILER
+      location: WEDEL
+- wmi_prefix: E21
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Zmiev-Trans (truck trailer) (Ukraine)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0479'
+      wmi1: W09
+      wmi2: E21
+      manufacturer: EXPRESSO-DEUTSCHLAND TRANSPORTGERAETE GMBH (ANH.)
+      location: KASSEL
+- wmi_prefix: E27
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Esterer (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6128'
+      wmi1: W09
+      wmi2: E27
+      manufacturer: DR.-ING. ULRICH ESTERER GMBH & CO KG (ANHAENGER)
+      location: HELSA
+- wmi_prefix: E32
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - ES-GE (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8663'
+      wmi1: W09
+      wmi2: E32
+      manufacturer: ES-GE NUTZFAHRZEUGE GMBH (ANHAENGER)
+      location: ESSEN
+- wmi_prefix: E45
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Eurotank (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1468'
+      wmi1: W09
+      wmi2: E45
+      manufacturer: Eurotank GmbH
+      location: Kalkar
+- wmi_prefix: E73
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Sitcar (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: E88
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Cacciamali (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EAA
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Aurus Motors (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EAN
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Evolute (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EAU
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Elektromobili Manufacturing Rus - EVM (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EB1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Elbo (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EBE
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Sollers-Auto (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EBZ
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Nizhekotrans bus (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: ECE
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - XCITE (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: ECW
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Trans-Alfa bus (Russia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EE7
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Ekova (bus) (Czech Republic)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EF1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Electrify (minibus) (Latvia)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EY4
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Brabill (minibus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: EZ1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Enerco (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: F16
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - OMT (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '7961'
+      wmi1: W09
+      wmi2: F16
+      manufacturer: FALKNER SPEZIALFAHRZEUGE GMBH & CO KG (ANHAENGER)
+      location: NEUENBURG
+- wmi_prefix: F21
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - FGM (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6667'
+      wmi1: W09
+      wmi2: F21
+      manufacturer: JOSEF FINKL KG FAHRZEUGBAU (ANHAENGER)
+      location: BISSINGEN UEB.DONAUWOERTH
+- wmi_prefix: F46
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - FSN Fahrzeugbau (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8631'
+      wmi1: W09
+      wmi2: F46
+      manufacturer: FSN FAHRZEUGTECHNIK GMBH (ANHAENGER)
+      location: ROSTOCK
+- wmi_prefix: F48
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Rampini Carlo S.p.A. (bus)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0943'
+      wmi1: W09
+      wmi2: F48
+      manufacturer: HEINRICH FUCHS GMBH & CO KG FAHRZ.-U.KAROSSERIEB.ANH
+      location: LOLLAR KRS.GIESSEN
+- wmi_prefix: F57
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Twike
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '2262'
+      wmi1: W09
+      wmi2: F57
+      manufacturer: TWIKE GmbH
+      location: Rosenthal
+    - kba_id: '8814'
+      wmi1: W09
+      wmi2: F57
+      manufacturer: FINE MOBILE GMBH (PKW-TRIKE)
+      location: ROSENTHAL
+- wmi_prefix: FBC
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Xiamen Fengtai Bus & Coach International Co., Ltd. (FTBCI) (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: FF6
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Lotos (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: FK1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dapa Trailer (truck trailer) (Denmark)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: FR1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Feber (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: FT1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - FWD Corp.
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1062'
+      wmi1: 1F9
+      wmi2: FT1
+      manufacturer: FWD CORPORATION (FWD/TRUCK)
+      location: CLINTONVILLE (WISCONSIN)/USA
+- wmi_prefix: FY1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Sherp
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: G10
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - GOFA (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6142'
+      wmi1: W09
+      wmi2: G10
+      manufacturer: GOFA Gocher Fahrzeugbau GmbH
+      location: Goch
+- wmi_prefix: G64
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Gumpert
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '1208'
+      wmi1: W09
+      wmi2: G64
+      manufacturer: GUMPERT Sportwagenmanufaktur GmbH
+      location: Altenburg
+- wmi_prefix: G97
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - EPT Horus (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: GR0
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - GRAS (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: GS0
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Gsodam Fahrzeugbau (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: H02
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - O.ME.P.S. (truck trailer)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: H08
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Poseidonas Litsakis (trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: H0G
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Wisdom (Fujian) Motor Co., Ltd. (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: H10
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Heitling Fahrzeugbau
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6950'
+      wmi1: W09
+      wmi2: H10
+      manufacturer: Heitling Fahrzeugbau GmbH & Co.KG
+      location: Melle
+- wmi_prefix: H21
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Dietrich Hisle GmbH (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6665'
+      wmi1: W09
+      wmi2: H21
+      manufacturer: DIETRICH HILSE GMBH FAHRZEUGBAU (ANHAENGER)
+      location: HILDESHEIM
+- wmi_prefix: H33
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Rappas Trailer (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0294'
+      wmi1: W09
+      wmi2: H33
+      manufacturer: FAHRZEUGBAU HALLER GMBH (ANHAENGER)
+      location: STUTTGART-FEUERBACH
+- wmi_prefix: H34
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Flexi-Wheels (trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0471'
+      wmi1: W09
+      wmi2: H34
+      manufacturer: KAROSSERIEBAU H.GR.HOEOETMANN GMBH (ANHAENGER)
+      location: BAD BENTHEIM
+- wmi_prefix: H44
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Green-technik by Green Produzione s.r.l. (machine trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0784'
+      wmi1: W09
+      wmi2: H44
+      manufacturer: HERMANN H.HEIK (ANHAENGER)
+      location: HAMBURG
+- wmi_prefix: H46
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Hendricks (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '6463'
+      wmi1: W09
+      wmi2: H46
+      manufacturer: HENDRICKS BEHAELTERFAHRZEUGBAU GMBH & CO KG (ANH.)
+      location: GOCH
+- wmi_prefix: H49
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - H&W Nutzfahrzeugtechnik GmbH (truck trailer)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0870'
+      wmi1: W09
+      wmi2: H49
+      manufacturer: H.+W. NUTZFAHRZEUGTECHNIK GMBH FAHRZEUGBAU (ANH.)
+      location: VREDEN
+- wmi_prefix: H51
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Eurotrailer Tourlakopoulos (trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '0648'
+      wmi1: W09
+      wmi2: H51
+      manufacturer: HELLMERS GMBH FAHRZEUGBAU (ANHAENGER)
+      location: WITTSTOCK
+- wmi_prefix: H92
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Diamantis N. & Co. (trailer) (Greece)
+  source_urls: []
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '8652'
+      wmi1: W09
+      wmi2: H92
+      manufacturer: XAVER HECHTFISCHER (ANHAENGER)
+      location: SCHWARZENBACH/SAALE
+- wmi_prefix: HA7
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Jinan Qingqi KR Motors Co., Ltd.
+  source_urls: []
+  assessment:
+    status: exact_kba_wmi1
+    finding: Exact code is listed in the KBA WMI1 field. KBA data supports the manufacturer association but supplies no allocation date in this table.
+    kba_matches:
+    - kba_id: '2154'
+      wmi1: HA7
+      wmi2:
+      manufacturer: Jinan Qingqi KR Motorcycle Co., Ltd
+      location: Jinan/China
+    - kba_id: '9870'
+      wmi1: W09
+      wmi2: HA7
+      manufacturer: H+K NUTZFZG.GBR CITY TRANS (NUTZFAHRZEUGE)
+      location: RIELASINGEN
+- wmi_prefix: HA8
+  region_group: Africa (A-H)
+  candidate_source: Wikipedia
+  candidate_names:
+  - HWA AG
+  source_urls:
+  - https://en.wikipedia.org/wiki/HWA_AG
+  assessment:
+    status: kba_wmi2_only
+    finding: Code appears only in KBA WMI2 entries, paired with another WMI1. This does not independently establish the candidate as a standalone three-character WMI.
+    kba_matches:
+    - kba_id: '9880'
+      wmi1: W09
+      wmi2: HA8
+      manufacturer: HWA AG
+      location: AFFALTERBACH
+- wmi_prefix: HES
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - smart Automobile Co., Ltd. (Mercedes-Geely joint venture)
+  source_urls: []
+  assessment:
+    status: exact_kba_wmi1
+    finding: Exact code is listed in the KBA WMI1 field. KBA data supports the manufacturer association but supplies no allocation date in this table.
+    kba_matches:
+    - kba_id: '2320'
+      wmi1: HES
+      wmi2:
+      manufacturer: smart Automobile Co., Ltd.
+      location: Ningbo, Zhejiang Province/China
+- wmi_prefix: HF1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - HFR Trailer A/S (truck trailer) (Denmark)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HFF
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Anhui Huaxia Vehicle Manufacturing Co., Ltd. (bus)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HGL
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Farizon Auto van (Geely)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HGX
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Wuling Motors commercial vehicle (Geely)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HHZ
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Huazi Automobile
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HJ4
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - BAW car
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HJR
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Jetour, Chery Commercial Vehicle (Chery)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HJZ
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Juzhen Chengshi van (Geely)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HLX
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Li Auto
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HM1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - HMK Bilcon A/S (truck trailer) (Denmark)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HP1
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Hipocar (truck trailer) (Czech Republic)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HRV
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Beijing Henrey Automobile Technology Co., Ltd.
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HVW
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - Volkswagen Anhui
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []
+- wmi_prefix: HWM
+  region_group: Africa (A-H)
+  candidate_source: Wikibooks
+  candidate_names:
+  - WM Motor Technology Co., Ltd. (Weltmeister)
+  source_urls: []
+  assessment:
+    status: not_found_in_structured_sources
+    finding: No exact match found in the pinned vPIC WMI table or KBA WMI1/WMI2 fields. The single secondary-list entry remains unverified.
+    kba_matches: []

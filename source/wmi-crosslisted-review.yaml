@@ -1,0 +1,630 @@
+---
+scope: 48 prefixes appearing in both Wikibooks and Wikipedia candidate lists
+source_snapshot: way-platform/vin-go@9620f2fe5982730683cc61a4eb882f84099488ba
+review_method: Exact code check against pinned NHTSA vPIC WMI rows and KBA WMI1/WMI2 fields. This is a structured-source screening, not proof of allocation dates or a complete global authority search.
+status_counts:
+  kba_wmi2_not_standalone: 4
+  unverified: 39
+  exact_vpic_record_2015: 1
+  kba_wmi2_ambiguous: 1
+  kba_wmi2_conflicting: 3
+candidates:
+- wmi_prefix: '607'
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - Mathieu (sweeper)
+    wikipedia:
+    - Mathieu Fayat Group
+  assessment:
+    status: kba_wmi2_not_standalone
+    finding: KBA lists 607 in WMI2 paired with WMI1 VF9 for MATHIEU S.A. (France, KBA 1304), indicating composite VF9607 in that table, not a standalone 607 allocation.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '673'
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - Venturi Automobiles
+    wikipedia:
+    - Venturi Automobiles
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '682'
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - Mosler Automotive
+    wikipedia:
+    - Mosler Automotive
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 6G3
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - General Motors Chevrolet 2014-2017
+    wikipedia:
+    - Chevrolet
+  assessment:
+    status: exact_vpic_record_2015
+    finding: 'Exact vPIC WMI row: ManufacturerId 984 (GENERAL MOTORS LLC), VehicleTypeId 2, CreatedOn 2015-03-24, CountryId null. This verifies a vPIC record, but its database-entry date does not establish allocation date.'
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/manufacturer.csv
+- wmi_prefix: 6U9
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - Privately Imported car in Australia
+    wikipedia:
+    - Low Volume (Grey) Import Vehicles which don't have 17 Digit VIN. Uses NON ISO VIN with "Filler 0's between WMI & Non Iso VIN – I.e Japanese VIN PV35-400637 would become 6U90000PV35400637
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '795'
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - Bugatti Automobiles S.A.S.
+    wikipedia:
+    - Bugatti Automobiles S.A.S.
+  assessment:
+    status: kba_wmi2_not_standalone
+    finding: KBA lists 795 in WMI2 paired with WMI1 VF9 for AUTOMOBILES E.BUGATTI (France, KBA 3000), indicating composite VF9795 in that table, not a standalone 795 allocation.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 7AT
+  region_group: Oceania (6-7)
+  candidate_names:
+    wikibooks:
+    - VIN assigned by the New Zealand Transport Authority Waka Kotahi from 29 November 2009
+    wikipedia:
+    - NZ Transport Agency (post–2009)
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '816'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Proterra Through mid-2019
+    wikipedia:
+    - Proterra Through mid-2019
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '829'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Industrias Quantum Motors S.A. (Bolivia)
+    wikipedia:
+    - Quantum Motors
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '842'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Saleen S7
+    wikipedia:
+    - Saleen S7
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '899'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Tomcar USA
+    wikipedia:
+    - Tomcar USA
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 8AN
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Nissan Argentina
+    wikipedia:
+    - Nissan
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 8GD
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Automotores Franco Chilena S.A. Peugeot
+    wikipedia:
+    - Automotores Franco Chilena S.A Peugeot
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 8L4
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Great Wall Motors made by Ciudad del Auto (Ciauto)
+    wikipedia:
+    - Great Wall Motors made by Ciudad del Auto Ciauto Cia. Ltda.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 8XV
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Iveco Venezuela C.A.
+    wikipedia:
+    - Iveco Venezuela C.A.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 94N
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - RWM Brazil
+    wikipedia:
+    - RWM Brazil
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 94T
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Troller Veículos Especiais
+    wikipedia:
+    - Troller Veículos Especiais
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '953'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - VW Truck & Bus / MAN Truck & Bus
+    wikipedia:
+    - VW Truck & Bus / MAN Truck & Bus
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 96P
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Kawasaki
+    wikipedia:
+    - Kawasaki
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '975'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Motus Motorcycles
+    wikipedia:
+    - Motus Motorcycles
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: '988'
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Jeep, Ram Rampage, and Fiat Toro (made at the Goiana plant)
+    wikipedia:
+    - Jeep and Fiat (made at the Goiana plant)
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 98M
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - BMW car/SUV
+    wikipedia:
+    - BMW car/SUV
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 98R
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Chery
+    wikipedia:
+    - Chery
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 99A
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Audi 2016-
+    wikipedia:
+    - Audi 2016-
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 99J
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Jaguar Land Rover
+    wikipedia:
+    - Jaguar Land Rover
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 99K
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Haojue & Kymco assembled by JTZ Indústria e Comércio de Motos
+    wikipedia:
+    - Haojue & Kymco assembled by JTZ Indústria e Comércio de Motos
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 99Z
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - BMW Motorrad (Motorcycle assembled by BMW 2017-)
+    wikipedia:
+    - BMW Motorrad Motorcycle assembled by BMW 2017-
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 9BH
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Hyundai Motor Brasil
+    wikipedia:
+    - Hyundai Motor Brasil
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 9EZ
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - homemade or handbuilt vehicles
+    wikipedia:
+    - Homebuilt vehicles
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 9UW
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Kia made by Nordex S.A.
+    wikipedia:
+    - Kia made by Nordex S.A.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 9V7
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Citroen made by Nordex S.A. (Jumpy)
+    wikipedia:
+    - Citroen made by Nordex S.A.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: 9V8
+  region_group: South America (8-9)
+  candidate_names:
+    wikibooks:
+    - Peugeot made by Nordex S.A. (Expert)
+    wikipedia:
+    - Peugeot made by Nordex S.A.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: A12
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Lamborghini through mid-2003 (including LM002)
+    wikipedia:
+    - Lamborghini through mid 2003
+  assessment:
+    status: kba_wmi2_ambiguous
+    finding: KBA lists A12 as WMI2 under ZA9 for LAMBORGHINI SPA (Italy, KBA 4026) and under W09 for AST AUFBAUTEN U.SPEZIALCONTAINER (Germany, KBA 7913); it is not a unique standalone manufacturer mapping.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: AB8
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Rimac Automobili (Croatia)
+    wikipedia:
+    - Rimac Automobili
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: ABJ
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Mitsubishi Colt & Triton pickups made by Mercedes-Benz South Africa 1994–2011
+    - Mitsubishi Fuso made by Daimler Trucks & Buses Southern Africa
+    wikipedia:
+    - Mitsubishi Colt & Triton pickups made by Mercedes-Benz South Africa 1994–2011
+    - Mitsubishi Fuso made by Daimler Trucks & Buses Southern Africa
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: AC5
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Hyundai Automotive South Africa
+    wikipedia:
+    - Hyundai Automotive South Africa (cars)
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: ACV
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Isuzu Motors South Africa 2018-
+    wikipedia:
+    - Isuzu Motors South Africa 2018-
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: ADD
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - UD Trucks Southern Africa (Pty) Ltd.
+    wikipedia:
+    - UD Trucks Southern Africa (Pty) Ltd
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: ADR
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Renault Sandero made by Nissan South Africa (Pty) Ltd.
+    wikipedia:
+    - Renault Sandero made by Nissan South Africa (Pty) Ltd
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: ADX
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Tata Automobile Corporation (SA) Ltd.
+    wikipedia:
+    - Tata Automobile Corporation (SA) Ltd.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: AFB
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Mazda BT-50 made by Ford Motor Company of Southern Africa
+    wikipedia:
+    - Mazda BT-50 made by Ford Motor Company of Southern Africa
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: B09
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Bitter Cars
+    - Mauri Bus System
+    wikipedia:
+    - Bitter Cars
+  assessment:
+    status: kba_wmi2_conflicting
+    finding: KBA lists B09 in WMI2 paired with WMI1 W09 for BITTER GMBH & CO KG (Germany, KBA 6539). Wikibooks also lists Mauri Bus System, so the bare three-character mapping is conflicting.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: B16
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Brabus
+    wikipedia:
+    - Brabus
+  assessment:
+    status: kba_wmi2_not_standalone
+    finding: KBA lists B16 in WMI2 paired with WMI1 W09 for BRABUS GmbH (Germany, KBA 7780), indicating composite W09B16 rather than standalone WMI B16.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: BF9
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - KIBO Motorcycles, Kenya
+    wikipedia:
+    - KIBO Motorcycles
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: D05
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Drögmöller (bus)
+    wikipedia:
+    - Drögmöller
+  assessment:
+    status: kba_wmi2_not_standalone
+    finding: KBA lists D05 in WMI2 paired with WMI1 W09 for DROEGMOELLER KAROSSERIEN (Germany, KBA 6356), indicating composite W09D05 rather than standalone WMI D05.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: D38
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Cizeta Automobili SRL
+    wikipedia:
+    - Cizeta Automobili SRL
+  assessment:
+    status: kba_wmi2_conflicting
+    finding: KBA lists D38 in WMI2 paired with WMI1 W09 for DOPPSTADT CALBE (Germany, KBA 1298), differing from Cizeta Automobili in the secondary lists.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: D39
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Bugatti Automobili S.p.A
+    wikipedia:
+    - Bugatti Automobili S.p.A
+  assessment:
+    status: kba_wmi2_conflicting
+    finding: KBA lists D39 in WMI2 paired with WMI1 W09 for D.M. NUTZFAHRZEUGTECHNIK (Germany, KBA 1314), differing from Bugatti Automobili in the secondary lists.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
+- wmi_prefix: F76
+  region_group: Africa (A-H)
+  candidate_names:
+    wikibooks:
+    - Pagani Automobili S.p.A.
+    wikipedia:
+    - Pagani Automobili S.p.A.
+  assessment:
+    status: unverified
+    finding: No exact WMI entry found in the pinned vPIC WMI table or as a KBA WMI1/WMI2 value. Agreement between Wikibooks and Wikipedia is not sufficient to verify a standalone WMI assignment or its allocation date.
+    evidence_urls:
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv
+    - https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba/wmi.csv
