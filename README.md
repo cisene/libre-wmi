@@ -10,3 +10,57 @@ The source of this data is somewhat dated but the nature of WMI's is that once t
 
 
 The data as it currently sits are missing details and has not been transformed into usable structures, yet. Some entries/issues might be missing all together and some needs translations to English.
+
+## Python library
+
+Install the library locally:
+
+```console
+pip install .
+```
+
+Look up a manufacturer by WMI or VIN:
+
+```python
+import libre_wmi
+
+manufacturer = libre_wmi.lookup("1G1...")
+print(manufacturer.name)
+print(manufacturer.country)
+
+# 6-character WMIs with extensions are supported as well
+manufacturer = libre_wmi.lookup("109001")
+```
+
+Infer a country from a VIN:
+
+```python
+country = libre_wmi.lookup_country("WBA...")
+print(country.country)
+# or
+print(libre_wmi.country_for_vin("WBA..."))
+```
+
+Search the dataset:
+
+```python
+for item in libre_wmi.search(country="United States", name="Trailer"):
+    print(item.manufacturer, item.name)
+```
+
+### Data coverage and sources
+
+The original records are retained. The dataset also includes WMI records absent
+from the original list that were created in NHTSA's vPIC database from 2016
+through November 2025. These additions include trailers, motorcycles, trucks,
+buses, passenger vehicles, and other vehicle types. Each imported record exposes
+`source` and `created_on` fields. `created_on` is the vPIC database entry date;
+it does not establish when the identifier was first allocated.
+
+The vPIC additions were taken from the pinned
+[WMI table snapshot](https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv)
+in [way-platform/vin-go](https://github.com/way-platform/vin-go), which
+identifies NHTSA vPIC as its data source. This improves coverage but is not a
+complete global allocation registry. Original comments are empty; French and
+Spanish vehicle-type descriptions have been translated to English where
+identified. Manufacturer names remain in their source form.
