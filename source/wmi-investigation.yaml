@@ -1,0 +1,1957 @@
+source_snapshot: "way-platform/vin-go@9620f2fe5982730683cc61a4eb882f84099488ba"
+filtered_against: "cisene/libre-wmi@6bdf58f"
+status: "unverified_candidate"
+candidates:
+  - wmi_prefix: "607"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Mathieu (sweeper)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Mathieu Fayat Group"
+      urls:
+        - "https://en.wikipedia.org/wiki/Fayat_Group"
+  - wmi_prefix: "612"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Tiger Racing (kit car)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "621"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "AC Cars (Ace)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "626"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Canoo Inc."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "673"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Venturi Automobiles"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Venturi Automobiles"
+      urls:
+        - "https://en.wikipedia.org/wiki/Venturi_(automobile)"
+  - wmi_prefix: "674"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Hines Specialty Vehicle Group"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "682"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Mosler Automotive"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Mosler Automotive"
+      urls:
+        - "https://en.wikipedia.org/wiki/Mosler_Automotive"
+  - wmi_prefix: "6G3"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "General Motors Chevrolet 2014-2017"
+      urls:
+        - "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/GM/VIN_Codes"
+    wikipedia:
+      manufacturer_names:
+        - "Chevrolet"
+      urls:
+        - "https://en.wikipedia.org/wiki/Chevrolet"
+  - wmi_prefix: "6KT"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "BCI Bus"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "6U9"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Privately Imported car in Australia"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Low Volume (Grey) Import Vehicles which don't have 17 Digit VIN. Uses NON ISO VIN with \"Filler 0's between WMI & Non Iso VIN – I.e Japanese VIN PV35-400637 would become 6U90000PV35400637"
+      urls: []
+  - wmi_prefix: "6ZZ"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Low Volume (Grey) Import Vehicles which don't have 17 Digit VIN. Uses NON ISO VIN with \"Filler 0's between WMI & Non Iso VIN – I.e Japanese VIN PV35-400637 would become 6ZZ0000PV35400637"
+      urls: []
+  - wmi_prefix: "717"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Thunder Mountain Custom Cycles"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "772"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Cozad (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "791"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Dennis Eagle, Inc."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "795"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "Bugatti Automobiles S.A.S."
+      urls:
+        - "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/Bugatti/VIN_Codes"
+    wikipedia:
+      manufacturer_names:
+        - "Bugatti Automobiles S.A.S."
+      urls:
+        - "https://en.wikipedia.org/wiki/Bugatti_Automobiles"
+  - wmi_prefix: "7AT"
+    region_group: "Oceania (6-7)"
+    wikibooks:
+      manufacturer_names:
+        - "VIN assigned by the New Zealand Transport Authority Waka Kotahi from 29 November 2009"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "NZ Transport Agency (post–2009)"
+      urls:
+        - "https://en.wikipedia.org/wiki/NZ_Transport_Agency"
+  - wmi_prefix: "816"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Proterra Through mid-2019"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Proterra Through mid-2019"
+      urls:
+        - "https://en.wikipedia.org/wiki/Proterra_(bus_manufacturer)"
+  - wmi_prefix: "825"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "TICO Manufacturing Company (truck)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "829"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Industrias Quantum Motors S.A. (Bolivia)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Quantum Motors"
+      urls:
+        - "https://en.wikipedia.org/wiki/Quantum_Motors"
+  - wmi_prefix: "842"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Saleen S7"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Saleen S7"
+      urls:
+        - "https://en.wikipedia.org/wiki/Saleen_S7"
+  - wmi_prefix: "848"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "G. Magyar (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "880"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Bolloré Bluebus"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "899"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Tomcar USA"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Tomcar USA"
+      urls:
+        - "https://en.wikipedia.org/wiki/Tomcar"
+  - wmi_prefix: "8AN"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Nissan Argentina"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Nissan"
+      urls:
+        - "https://en.wikipedia.org/wiki/Nissan"
+  - wmi_prefix: "8F9"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Reborn Electric Motors SPA"
+      urls:
+        - "https://en.wikipedia.org/w/index.php?title=Reborn_Electric_Motors_SPA&action=edit&redlink=1"
+  - wmi_prefix: "8GD"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Automotores Franco Chilena S.A. Peugeot"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Automotores Franco Chilena S.A Peugeot"
+      urls:
+        - "https://de.wikipedia.org/wiki/Automotores_Franco_Chilena; https://en.wikipedia.org/wiki/Peugeot"
+  - wmi_prefix: "8L4"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Great Wall Motors made by Ciudad del Auto (Ciauto)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Great Wall Motors made by Ciudad del Auto Ciauto Cia. Ltda."
+      urls:
+        - "https://en.wikipedia.org/wiki/Great_Wall_Motors"
+  - wmi_prefix: "8XV"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Iveco Venezuela C.A."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Iveco Venezuela C.A."
+      urls:
+        - "https://en.wikipedia.org/wiki/Iveco"
+  - wmi_prefix: "901"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Suckerpunch Sallys, LLC"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "903"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Royal Enfield assembled by Grupo Multi"
+      urls:
+        - "https://en.wikipedia.org/wiki/Royal_Enfield"
+  - wmi_prefix: "917"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Nogebus (Spain)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "92H"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Origem Brazil"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "92Z"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Great Wall Motors"
+      urls:
+        - "https://en.wikipedia.org/wiki/Great_Wall_Motors"
+  - wmi_prefix: "94N"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "RWM Brazil"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "RWM Brazil"
+      urls:
+        - "https://en.wikipedia.org/w/index.php?title=RWM_Brazil&action=edit&redlink=1"
+  - wmi_prefix: "94T"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Troller Veículos Especiais"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Troller Veículos Especiais"
+      urls:
+        - "https://en.wikipedia.org/wiki/Troller_Ve%C3%ADculos_Especiais"
+  - wmi_prefix: "953"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "VW Truck & Bus / MAN Truck & Bus"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "VW Truck & Bus / MAN Truck & Bus"
+      urls:
+        - "https://en.wikipedia.org/wiki/Volkswagen_Caminh%C3%B5es_e_%C3%94nibus; https://en.wikipedia.org/wiki/MAN_Truck_%26_Bus"
+  - wmi_prefix: "96P"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Kawasaki"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Kawasaki"
+      urls:
+        - "https://en.wikipedia.org/wiki/Kawasaki_motorcycles"
+  - wmi_prefix: "970"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Three Two Chopper"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "971"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Cool Amphibious Manufacturers International"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "975"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Motus Motorcycles"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Motus Motorcycles"
+      urls:
+        - "https://en.wikipedia.org/wiki/Motus_MST"
+  - wmi_prefix: "988"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Jeep, Ram Rampage, and Fiat Toro (made at the Goiana plant)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Jeep and Fiat (made at the Goiana plant)"
+      urls:
+        - "https://en.wikipedia.org/wiki/Jeep; https://en.wikipedia.org/wiki/Fiat"
+  - wmi_prefix: "98M"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "BMW car/SUV"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "BMW car/SUV"
+      urls:
+        - "https://en.wikipedia.org/wiki/BMW"
+  - wmi_prefix: "98P"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "DAF Trucks"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "98R"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Chery"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Chery"
+      urls:
+        - "https://en.wikipedia.org/wiki/Chery"
+  - wmi_prefix: "99A"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Audi 2016-"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Audi 2016-"
+      urls:
+        - "https://en.wikipedia.org/wiki/Audi"
+  - wmi_prefix: "99H"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Shineray"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "99J"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Jaguar Land Rover"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Jaguar Land Rover"
+      urls:
+        - "https://en.wikipedia.org/wiki/Jaguar_Land_Rover#Operations"
+  - wmi_prefix: "99K"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Haojue & Kymco assembled by JTZ Indústria e Comércio de Motos"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Haojue & Kymco assembled by JTZ Indústria e Comércio de Motos"
+      urls:
+        - "https://en.wikipedia.org/w/index.php?title=Haojue&action=edit&redlink=1; https://en.wikipedia.org/wiki/Kymco"
+  - wmi_prefix: "99Z"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "BMW Motorrad (Motorcycle assembled by BMW 2017-)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "BMW Motorrad Motorcycle assembled by BMW 2017-"
+      urls:
+        - "https://en.wikipedia.org/wiki/BMW_Motorrad"
+  - wmi_prefix: "9BH"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Hyundai Motor Brasil"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Hyundai Motor Brasil"
+      urls:
+        - "https://en.wikipedia.org/wiki/Hyundai_Motor_Brasil"
+  - wmi_prefix: "9EZ"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "homemade or handbuilt vehicles"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Homebuilt vehicles"
+      urls:
+        - "https://en.wikipedia.org/wiki/Homebuilt_machines"
+  - wmi_prefix: "9UW"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Kia made by Nordex S.A."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Kia made by Nordex S.A."
+      urls:
+        - "https://en.wikipedia.org/wiki/Kia"
+  - wmi_prefix: "9V7"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Citroen made by Nordex S.A. (Jumpy)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Citroen made by Nordex S.A."
+      urls:
+        - "https://en.wikipedia.org/wiki/Citroen"
+  - wmi_prefix: "9V8"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Peugeot made by Nordex S.A. (Expert)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Peugeot made by Nordex S.A."
+      urls:
+        - "https://en.wikipedia.org/wiki/Peugeot"
+  - wmi_prefix: "9VC"
+    region_group: "South America (8-9)"
+    wikibooks:
+      manufacturer_names:
+        - "Fiat made by Nordex S.A. (Scudo, 2025 Titano)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A11"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Morgan Roadster (V6) (USA)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A12"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Lamborghini through mid-2003 (including LM002)"
+      urls:
+        - "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/Lamborghini/VIN_Codes"
+    wikipedia:
+      manufacturer_names:
+        - "Lamborghini through mid 2003"
+      urls:
+        - "https://en.wikipedia.org/wiki/Lamborghini"
+  - wmi_prefix: "A17"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Carrozzeria Luigi Dalla Via (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A18"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "De Simon (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A23"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "OdAZ (truck trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A27"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Groenewold Carrosseriefabriek B.V."
+      urls: []
+  - wmi_prefix: "A33"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Bucher Schörling Italia (sweeper)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A55"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Artega Automobile"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A71"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Apollo"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "A98"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "VARZ (trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AB8"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Rimac Automobili (Croatia)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Rimac Automobili"
+      urls:
+        - "https://en.wikipedia.org/wiki/Rimac_Automobili"
+  - wmi_prefix: "ABJ"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Mitsubishi Colt & Triton pickups made by Mercedes-Benz South Africa 1994–2011"
+        - "Mitsubishi Fuso made by Daimler Trucks & Buses Southern Africa"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Mitsubishi Colt & Triton pickups made by Mercedes-Benz South Africa 1994–2011"
+        - "Mitsubishi Fuso made by Daimler Trucks & Buses Southern Africa"
+      urls:
+        - "https://en.wikipedia.org/wiki/Fuso_(company)"
+        - "https://en.wikipedia.org/wiki/Mitsubishi_Triton; https://en.wikipedia.org/wiki/Mercedes-Benz_South_Africa"
+  - wmi_prefix: "AC5"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Hyundai Automotive South Africa"
+      urls:
+        - "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/Hyundai/VIN_Codes"
+    wikipedia:
+      manufacturer_names:
+        - "Hyundai Automotive South Africa (cars)"
+      urls:
+        - "https://en.wikipedia.org/wiki/Hyundai_Automotive_South_Africa"
+  - wmi_prefix: "ACV"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Isuzu Motors South Africa 2018-"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Isuzu Motors South Africa 2018-"
+      urls:
+        - "https://en.wikipedia.org/wiki/Isuzu_Trucks_South_Africa"
+  - wmi_prefix: "AD4"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "ВМЗ (VMZ) bus"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "ADD"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "UD Trucks Southern Africa (Pty) Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "UD Trucks Southern Africa (Pty) Ltd"
+      urls:
+        - "https://en.wikipedia.org/wiki/UD_Trucks"
+  - wmi_prefix: "ADR"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Renault Sandero made by Nissan South Africa (Pty) Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Renault Sandero made by Nissan South Africa (Pty) Ltd"
+      urls:
+        - "https://en.wikipedia.org/wiki/Renault_Sandero; https://en.wikipedia.org/wiki/Nissan_South_Africa"
+  - wmi_prefix: "ADX"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Tata Automobile Corporation (SA) Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Tata Automobile Corporation (SA) Ltd."
+      urls:
+        - "https://en.wikipedia.org/wiki/Tata_Motors"
+  - wmi_prefix: "AFB"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Mazda BT-50 made by Ford Motor Company of Southern Africa"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Mazda BT-50 made by Ford Motor Company of Southern Africa"
+      urls:
+        - "https://en.wikipedia.org/wiki/Mazda_BT-50; https://en.wikipedia.org/wiki/Ford_Motor_Company_of_Southern_Africa"
+  - wmi_prefix: "AFD"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "BAIC Automotive South Africa"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AFZ"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Fiat Auto South Africa"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AH3"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Atmos Chrást s.r.o. (Czech Republic)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AM0"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "AMO Plant (bus) (Latvia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AP3"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Agados, spol. s.r.o. (trailer) (Czech Republic)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AR1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Emtech (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AS0"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "ASKO (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AT1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "ATP Trucks, ATP Bus"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "AYS"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Jiangsu Alfa Bus Co., Ltd. (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B01"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Sfakianakis bus Greece"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B09"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Bitter Cars"
+        - "Mauri Bus System"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Bitter Cars"
+      urls:
+        - "https://en.wikipedia.org/wiki/Bitter_Cars"
+  - wmi_prefix: "B16"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Brabus"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Brabus"
+      urls:
+        - "https://en.wikipedia.org/wiki/Brabus"
+  - wmi_prefix: "B19"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Stryi Avto (bus) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B21"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Everlast (truck trailer) (Ukraine)"
+        - "Hellenic Vehicle Industry - ELVO bus Greece"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B24"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "NK Trailers (truck trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B32"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Santey (trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B34"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Mistrall Siloveicoli (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B45"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Bolgan (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B48"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Bultmann (trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B49"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "OMSP Macola (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B65"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Avtoban (trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B75"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Knott (trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B91"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Boerner (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B95"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Carrozzeria Autodromo Modena (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "B98"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "VESTT (truck trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BAB"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "BMW cars 1986-2019"
+      urls: []
+  - wmi_prefix: "BC2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "BC-LDS (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BF8"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Rosvan bus"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BF9"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "KIBO Motorcycles, Kenya"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "KIBO Motorcycles"
+      urls: []
+  - wmi_prefix: "BFC"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Beijing North Huade Neoplan Bus Co., Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BG1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "GALA Syriusz (trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BG7"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "FAP (Serbia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BH8"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Megabus (bus) (Serbia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BM1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Beamish Beach Buggies (South Africa)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BM2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Feniksbus (minibus) (Serbia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BR1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Mercedes-Benz Algeria (SAFAV MB)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BRY"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "FIAT Algeria"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BU1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "BODEX (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "BUK"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Kiira Motors Corporation, Uganda"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "C09"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Carnehl Fahrzeugbau (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "C38"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Dulevo (sweeper)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "C49"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "TAD (truck trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "C65"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Electron (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "C79"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Electron (bus) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "CA2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Oasa bus (Oprava a stavba automobilů) (Czech Republic)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "CA3"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "MCV bus (Egypt)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "CAG"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "MAC for Mobility Manufacturing (Mansour Automotive Group)"
+      urls: []
+  - wmi_prefix: "CAH"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "MAC for Mobility Manufacturing (Mansour Automotive Group)"
+      urls: []
+  - wmi_prefix: "CB3"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Eurobus (Croatia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "CN1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "TR-Tec Pty Ltd. (South Africa)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "CU2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "EvoBus Russland (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "D04"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "DOLL (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "D05"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Drögmöller (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Drögmöller"
+      urls:
+        - "https://en.wikipedia.org/wiki/Dr%C3%B6gm%C3%B6ller"
+  - wmi_prefix: "D17"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Dinkel (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "D38"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Cizeta Automobili SRL"
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Cizeta Automobili SRL"
+      urls:
+        - "https://en.wikipedia.org/wiki/Cizeta_Automobili_SRL"
+  - wmi_prefix: "D39"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Bugatti Automobili S.p.A"
+      urls:
+        - "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/Bugatti/VIN_Codes"
+    wikipedia:
+      manufacturer_names:
+        - "Bugatti Automobili S.p.A"
+      urls:
+        - "https://en.wikipedia.org/wiki/Bugatti#Bugatti_Automobili_S.p.A._(1987–1995)"
+  - wmi_prefix: "D44"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Militsis (trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "D50"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Italdesign Giugiaro"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "D75"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Barrel Dash (truck trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DA3"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "DAB - Danish Automobile Building (acquired by Scania) (Denmark)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DDY"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Geyushi Motors (bus) (Egypt)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DE2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Demarco (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DJ2"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "VMK (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DR1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Dromech (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "DUR"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "TAM bus (Slovenia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E04"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Eder (trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E15"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Tecnobus Industries S.r.l."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E21"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Zmiev-Trans (truck trailer) (Ukraine)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E27"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Esterer (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E32"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "ES-GE (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E45"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Eurotank (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E73"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Sitcar (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "E88"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Cacciamali (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EAA"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Aurus Motors (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EAN"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Evolute (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EAU"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Elektromobili Manufacturing Rus - EVM (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EB1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Elbo (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EBE"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Sollers-Auto (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EBZ"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Nizhekotrans bus (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "ECE"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "XCITE (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "ECW"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Trans-Alfa bus (Russia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EE7"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Ekova (bus) (Czech Republic)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EF1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Electrify (minibus) (Latvia)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EY4"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Brabill (minibus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "EZ1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Enerco (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F16"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "OMT (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F21"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "FGM (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F46"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "FSN Fahrzeugbau (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F48"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Rampini Carlo S.p.A. (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F57"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Twike"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "F76"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Pagani Automobili S.p.A."
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "Pagani Automobili S.p.A."
+      urls:
+        - "https://en.wikipedia.org/wiki/Pagani_(company)"
+  - wmi_prefix: "FBC"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Xiamen Fengtai Bus & Coach International Co., Ltd. (FTBCI) (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "FF6"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Lotos (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "FK1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Dapa Trailer (truck trailer) (Denmark)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "FR1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Feber (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "FT1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "FWD Corp."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "FY1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Sherp"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "G10"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "GOFA (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "G64"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Gumpert"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "G97"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "EPT Horus (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "GR0"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "GRAS (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "GS0"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Gsodam Fahrzeugbau (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H02"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "O.ME.P.S. (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H08"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Poseidonas Litsakis (trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H0G"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Wisdom (Fujian) Motor Co., Ltd. (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H10"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Heitling Fahrzeugbau"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H21"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Dietrich Hisle GmbH (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H33"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Rappas Trailer (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H34"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Flexi-Wheels (trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H44"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Green-technik by Green Produzione s.r.l. (machine trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H46"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Hendricks (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H49"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "H&W Nutzfahrzeugtechnik GmbH (truck trailer)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H51"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Eurotrailer Tourlakopoulos (trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "H92"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Diamantis N. & Co. (trailer) (Greece)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HA7"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Jinan Qingqi KR Motors Co., Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HA8"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names: []
+      urls: []
+    wikipedia:
+      manufacturer_names:
+        - "HWA AG"
+      urls:
+        - "https://en.wikipedia.org/wiki/HWA_AG"
+  - wmi_prefix: "HES"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "smart Automobile Co., Ltd. (Mercedes-Geely joint venture)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HF1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "HFR Trailer A/S (truck trailer) (Denmark)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HFF"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Anhui Huaxia Vehicle Manufacturing Co., Ltd. (bus)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HGL"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Farizon Auto van (Geely)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HGX"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Wuling Motors commercial vehicle (Geely)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HHZ"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Huazi Automobile"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HJ4"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "BAW car"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HJR"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Jetour, Chery Commercial Vehicle (Chery)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HJZ"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Juzhen Chengshi van (Geely)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HLX"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Li Auto"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HM1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "HMK Bilcon A/S (truck trailer) (Denmark)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HP1"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Hipocar (truck trailer) (Czech Republic)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HRV"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Beijing Henrey Automobile Technology Co., Ltd."
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HVW"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "Volkswagen Anhui"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
+  - wmi_prefix: "HWM"
+    region_group: "Africa (A-H)"
+    wikibooks:
+      manufacturer_names:
+        - "WM Motor Technology Co., Ltd. (Weltmeister)"
+      urls: []
+    wikipedia:
+      manufacturer_names: []
+      urls: []
