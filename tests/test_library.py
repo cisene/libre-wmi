@@ -34,6 +34,21 @@ class LibreWmiTests(unittest.TestCase):
         self.assertIsNone(wmi.manufacturer_id)
         self.assertIsNone(libre_wmi.lookup_manufacturer_id(-1))
 
+    def test_exact_six_character_vpic_wmis_are_added(self):
+        expected = {
+            "1G9000": (11829, "GREEN ELEC-MOTOR INC."),
+            "3P9000": (11213, "OPERBUS S.A. DE C.V."),
+            "1F9000": (9940, "HEAT INNOVATIONS INC."),
+        }
+        for wmi_code, (manufacturer_id, name) in expected.items():
+            with self.subTest(wmi=wmi_code):
+                wmi = libre_wmi.lookup_wmi(wmi_code)
+                self.assertIsNotNone(wmi)
+                self.assertEqual(wmi.manufacturer_id, manufacturer_id)
+                manufacturer = libre_wmi.lookup_manufacturer_id(manufacturer_id)
+                self.assertIsNotNone(manufacturer)
+                self.assertEqual(manufacturer.name, name)
+
     def test_incomplete_low_volume_wmi_is_not_guessed(self):
         self.assertIsNone(libre_wmi.lookup_wmi("KL9"))
 

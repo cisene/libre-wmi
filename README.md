@@ -61,7 +61,7 @@ for item in libre_wmi.search(country="United States", name="Trailer"):
 ### Data coverage and sources
 
 The original records are retained. The dataset also includes WMI records absent
-from the original list that were created in NHTSA's vPIC database from 2016
+from the original list that were created in NHTSA's vPIC database from 2015
 through November 2025. These additions include trailers, motorcycles, trucks,
 buses, passenger vehicles, and other vehicle types. Each imported record exposes
 `source` and `created_on` fields. `created_on` is the vPIC database entry date;
