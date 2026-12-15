@@ -86,3 +86,17 @@ another useful source; its WMI data is included in the pinned
 [vin-go snapshot](https://github.com/way-platform/vin-go/tree/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba).
 The pinned vPIC data does not provide complete coverage of Asian WMI
 assignments, so unmatched records are not assigned inferred manufacturer IDs.
+
+### Regional WMI candidates for investigation
+
+`source/wmi-investigation.yaml` is a separate, non-runtime list of prefixes found
+in the pinned
+[Wikibooks](https://github.com/way-platform/vin-go/blob/9620f2fe5982730683cc61a4eb882f84099488ba/data/wikibooks/wmi.csv)
+and
+[Wikipedia](https://github.com/way-platform/vin-go/blob/9620f2fe5982730683cc61a4eb882f84099488ba/data/wikipedia/wmi.csv)
+lists but absent from this dataset by three-character prefix. It contains 150
+Africa-range, 16 Oceania-range, and 39 South America-range candidate prefixes.
+These are unverified leads, not confirmed new allocations or evidence of
+allocation dates; names and source links are retained separately for review.
+Wikibooks and Wikipedia content is subject to its applicable attribution and
+share-alike terms, which should be reviewed before redistributing derived data.
