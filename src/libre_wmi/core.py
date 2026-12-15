@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import ast
+import csv
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -23,6 +24,7 @@ class Manufacturer:
     web: Optional[str] = None
     source: Optional[str] = None
     created_on: Optional[str] = None
+    manufacturer_id: Optional[int] = None
 
     @property
     def wmi(self) -> str:
@@ -35,6 +37,12 @@ class Manufacturer:
     @property
     def vehicleTypes(self) -> tuple[str, ...]:
         return self.vehicle_types
+
+
+@dataclass(frozen=True)
+class VpicManufacturer:
+    manufacturer_id: int
+    name: str
 
 
 @dataclass(frozen=True)
@@ -56,6 +64,14 @@ def _scalar(value: str) -> object:
                 return value[1:-1]
         return ast.literal_eval(value)
     return value
+
+
+def _optional_int(value: object, field: str) -> Optional[int]:
+    if value is None:
+        return None
+    if isinstance(value, str) and value.isdecimal():
+        return int(value)
+    raise ValueError(f"{field} must be a non-negative integer")
 
 
 def _yaml_text() -> tuple[Path, Path]:
@@ -111,6 +127,9 @@ def _manufacturers() -> tuple[Manufacturer, ...]:
                 vehicle_types=vehicle_types,
                 comment=record["comment"] if isinstance(record["comment"], str) else None,
                 web=record["web"] if isinstance(record["web"], str) else None,
+                manufacturer_id=_optional_int(
+                    record.get("manufacturerId"), "manufacturerId"
+                ),
                 source=(
                     record["source"]
                     if isinstance(record.get("source"), str)
@@ -124,6 +143,31 @@ def _manufacturers() -> tuple[Manufacturer, ...]:
             )
         )
     return tuple(result)
+
+
+@lru_cache(maxsize=1)
+def _vpic_manufacturers() -> dict[int, VpicManufacturer]:
+    path = Path(__file__).with_name("data") / "vpic-manufacturers.csv"
+    manufacturers: dict[int, VpicManufacturer] = {}
+    with path.open("r", encoding="utf-8-sig", newline="") as source:
+        reader = csv.DictReader(source)
+        if reader.fieldnames != ["Id", "Name"]:
+            raise ValueError(f"unexpected vPIC manufacturer CSV header in {path}")
+        for row in reader:
+            raw_id = row["Id"]
+            name = row["Name"]
+            if not raw_id or not raw_id.isdecimal() or not name:
+                raise ValueError(f"invalid vPIC manufacturer row in {path}: {row!r}")
+            manufacturer_id = int(raw_id)
+            if manufacturer_id in manufacturers:
+                raise ValueError(
+                    f"duplicate vPIC ManufacturerId {manufacturer_id} in {path}"
+                )
+            manufacturers[manufacturer_id] = VpicManufacturer(
+                manufacturer_id=manufacturer_id,
+                name=name,
+            )
+    return manufacturers
 
 
 @lru_cache(maxsize=1)
@@ -193,6 +237,13 @@ def lookup_wmi(wmi: str) -> Optional[Manufacturer]:
 
 def lookup_vin(vin: str) -> Optional[Manufacturer]:
     return get_manufacturer(vin)
+
+
+def lookup_manufacturer_id(manufacturer_id: int) -> Optional[VpicManufacturer]:
+    """Resolve an NHTSA vPIC ManufacturerId to its manufacturer record."""
+    if not isinstance(manufacturer_id, int) or isinstance(manufacturer_id, bool):
+        raise TypeError("manufacturer_id must be an integer")
+    return _vpic_manufacturers().get(manufacturer_id)
 
 
 def lookup(value: str) -> Optional[Manufacturer]:

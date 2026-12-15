@@ -32,6 +32,16 @@ print(manufacturer.country)
 manufacturer = libre_wmi.lookup("109001")
 ```
 
+For WMI records linked to NHTSA vPIC, resolve the official `ManufacturerId`:
+
+```python
+wmi = libre_wmi.lookup_wmi("1L9550")
+if wmi is not None and wmi.manufacturer_id is not None:
+    manufacturer = libre_wmi.lookup_manufacturer_id(wmi.manufacturer_id)
+    if manufacturer is not None:
+        print(manufacturer.name)
+```
+
 Infer a country from a VIN:
 
 ```python
@@ -64,3 +74,15 @@ identifies NHTSA vPIC as its data source. This improves coverage but is not a
 complete global allocation registry. Original comments are empty; French and
 Spanish vehicle-type descriptions have been translated to English where
 identified. Manufacturer names remain in their source form.
+
+WMI records are linked to vPIC `ManufacturerId` values only when the pinned
+vPIC WMI table contains an exact matching WMI. Records without a direct match
+have `manufacturer_id=None`; the bundled `vpic-manufacturers.csv` resolves IDs
+present on matched records. The pinned vPIC manufacturer table is at
+[`data/vpic/manufacturer.csv`](https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/manufacturer.csv).
+
+For European coverage, the German Federal Motor Transport Authority (KBA) is
+another useful source; its WMI data is included in the pinned
+[vin-go snapshot](https://github.com/way-platform/vin-go/tree/9620f2fe5982730683cc61a4eb882f84099488ba/data/kba).
+The pinned vPIC data does not provide complete coverage of Asian WMI
+assignments, so unmatched records are not assigned inferred manufacturer IDs.
