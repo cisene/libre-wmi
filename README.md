@@ -100,3 +100,19 @@ These are unverified leads, not confirmed new allocations or evidence of
 allocation dates; names and source links are retained separately for review.
 Wikibooks and Wikipedia content is subject to its applicable attribution and
 share-alike terms, which should be reviewed before redistributing derived data.
+
+The initial structured-source screening of the 48 prefixes listed by both
+sites is recorded in `source/wmi-crosslisted-review.yaml`: 39 remain
+unverified against the pinned vPIC and KBA tables; eight occur as KBA `WMI2`
+values paired with another `WMI1` (including ambiguous or conflicting
+manufacturer labels); and `6G3` has an exact vPIC record dated in 2015. The
+vPIC date is a database-entry date, not proof of allocation timing. No
+post-2015 allocation was confirmed by this screening.
+
+A matching structured-source screen for the 157 candidates present in only one
+secondary list is recorded in `source/wmi-single-source-review.yaml`. Two
+prefixes (`HA7` and `HES`) occur exactly as KBA `WMI1` records, for Jinan
+Qingqi KR in China and smart Automobile in China respectively; the table gives
+no allocation dates. Another 55 appear only in KBA `WMI2` fields paired with a
+different `WMI1`, and 100 were not found in either structured table. None of
+these checks alone confirms a post-2015 allocation.
