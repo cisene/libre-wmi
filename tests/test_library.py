@@ -20,6 +20,20 @@ class LibreWmiTests(unittest.TestCase):
         self.assertIsNotNone(manufacturer)
         self.assertEqual(manufacturer.manufacturer, "1L9550")
 
+    def test_vpic_manufacturer_id_resolves(self):
+        wmi = libre_wmi.lookup_wmi("1L9550")
+        self.assertIsNotNone(wmi)
+        self.assertEqual(wmi.manufacturer_id, 13864)
+        manufacturer = libre_wmi.lookup_manufacturer_id(wmi.manufacturer_id)
+        self.assertIsNotNone(manufacturer)
+        self.assertEqual(manufacturer.name, "LIQUID PARTNERS OF AMERICA LLC")
+
+    def test_unmatched_wmi_has_no_vpic_manufacturer_id(self):
+        wmi = libre_wmi.lookup_wmi("100")
+        self.assertIsNotNone(wmi)
+        self.assertIsNone(wmi.manufacturer_id)
+        self.assertIsNone(libre_wmi.lookup_manufacturer_id(-1))
+
     def test_incomplete_low_volume_wmi_is_not_guessed(self):
         self.assertIsNone(libre_wmi.lookup_wmi("KL9"))
 

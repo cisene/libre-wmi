@@ -16,4 +16,4 @@ classifiers = [
 where = ["src"]
 
 [tool.setuptools.package-data]
-libre_wmi = ["data/*.yaml"]
+libre_wmi = ["data/*.yaml", "data/*.csv"]
