@@ -71,9 +71,11 @@ The vPIC additions were taken from the pinned
 [WMI table snapshot](https://raw.githubusercontent.com/way-platform/vin-go/9620f2fe5982730683cc61a4eb882f84099488ba/data/vpic/wmi.csv)
 in [way-platform/vin-go](https://github.com/way-platform/vin-go), which
 identifies NHTSA vPIC as its data source. This improves coverage but is not a
-complete global allocation registry. Original comments are empty; French and
-Spanish vehicle-type descriptions have been translated to English where
-identified. Manufacturer names remain in their source form.
+complete global allocation registry. Identified French, German, Portuguese,
+and Spanish vehicle-type descriptions have been translated to English.
+Manufacturer names remain in their source form. Missing country values are
+filled only when the repository's existing WMI country rules identify a match;
+unmatched values remain empty.
 
 WMI records are linked to vPIC `ManufacturerId` values only when the pinned
 vPIC WMI table contains an exact matching WMI. Records without a direct match
