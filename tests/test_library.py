@@ -74,6 +74,20 @@ class LibreWmiTests(unittest.TestCase):
         self.assertIsNotNone(country)
         self.assertEqual(country.country, "Germany")
 
+    def test_empty_country_is_filled_from_prefix_rules(self):
+        manufacturer = libre_wmi.lookup("6AJ")
+        self.assertIsNotNone(manufacturer)
+        self.assertEqual(manufacturer.country, "Australia")
+
+    def test_vehicle_type_translation(self):
+        manufacturer = libre_wmi.lookup("3A0")
+        self.assertIsNotNone(manufacturer)
+        self.assertEqual(manufacturer.vehicle_types, ("Semi-Trailers",))
+
+    def test_manufacturers_are_sorted_by_prefix(self):
+        prefixes = [item.prefix for item in libre_wmi.iter_manufacturers()]
+        self.assertEqual(prefixes, sorted(prefixes))
+
     def test_search(self):
         matches = libre_wmi.search(prefix="100")
         self.assertGreaterEqual(len(matches), 1)
