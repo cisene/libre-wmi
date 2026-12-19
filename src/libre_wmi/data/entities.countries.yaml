@@ -330,7 +330,7 @@ countries:
   re: ^Y[X-Z1-2][A-HJ-NPR-Z1-90]$
 
 - country: Belarus
-  cc: null
+  cc: by
   re: ^Y[3-5][A-HJ-NPR-Z1-90]$
 
 - country: Ukraine
